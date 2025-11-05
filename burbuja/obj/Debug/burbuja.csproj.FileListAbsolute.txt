@@ -1,0 +1,8 @@
+C:\Users\UCLAB807\Downloads\burbuja\bin\Debug\burbuja.exe.config
+C:\Users\UCLAB807\Downloads\burbuja\bin\Debug\burbuja.exe
+C:\Users\UCLAB807\Downloads\burbuja\bin\Debug\burbuja.pdb
+C:\Users\UCLAB807\Downloads\burbuja\obj\Debug\burbuja.csproj.AssemblyReference.cache
+C:\Users\UCLAB807\Downloads\burbuja\obj\Debug\burbuja.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB807\Downloads\burbuja\obj\Debug\burbuja.exe
+C:\Users\UCLAB807\Downloads\burbuja\obj\Debug\burbuja.pdb
+C:\Users\UCLAB807\Downloads\burbuja\obj\Debug\burbuja.exe.config
